@@ -1,0 +1,6 @@
+.container { display: flex; flex-direction: column; align-items: center; padding: 48px 24px; text-align: center; }
+.iconWrapper { background: #f1f5f9; border-radius: 16px; padding: 16px; margin-bottom: 16px; }
+.icon { font-size: 36px; color: #94a3b8; }
+.title { font-size: 16px; font-weight: 700; color: #1e293b; margin: 0 0 8px; }
+.description { font-size: 14px; color: #64748b; margin: 0; max-width: 360px; }
+.action { margin-top: 20px; }

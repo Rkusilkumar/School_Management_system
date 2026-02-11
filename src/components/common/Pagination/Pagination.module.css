@@ -1,0 +1,7 @@
+.container { display: flex; align-items: center; gap: 4px; justify-content: center; padding: 16px 0; }
+.navBtn, .pageBtn { display: flex; align-items: center; justify-content: center; border: 1.5px solid #e2e8f0; border-radius: 8px; background: #fff; cursor: pointer; transition: all 0.2s; font-family: 'Inter', sans-serif; }
+.navBtn { width: 36px; height: 36px; font-size: 18px; color: #64748b; }
+.navBtn:disabled { opacity: 0.4; cursor: not-allowed; }
+.pageBtn { min-width: 36px; height: 36px; font-size: 13px; font-weight: 600; color: #475569; }
+.pageBtn:hover { background: #f1f5f9; }
+.active { background: #4f46e5 !important; color: #fff !important; border-color: #4f46e5 !important; }

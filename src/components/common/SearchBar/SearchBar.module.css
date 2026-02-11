@@ -1,0 +1,5 @@
+.wrapper { position: relative; display: flex; align-items: center; background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 12px; transition: all 0.2s; }
+.wrapper:focus-within { border-color: #4f46e5; box-shadow: 0 0 0 3px rgba(79,70,229,0.08); background: #fff; }
+.icon { position: absolute; left: 14px; color: #94a3b8; font-size: 18px; }
+.input { width: 100%; padding: 10px 40px 10px 42px; border: none; background: transparent; font-size: 14px; color: #0f172a; outline: none; font-family: 'Inter', sans-serif; }
+.clearBtn { position: absolute; right: 10px; background: #e2e8f0; border: none; border-radius: 6px; padding: 4px; cursor: pointer; color: #64748b; display: flex; }

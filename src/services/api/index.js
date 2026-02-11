@@ -1,0 +1,11 @@
+export { default as api } from './axiosInstance';
+export { default as authService } from './authService';
+export { default as studentService } from './studentService';
+export { default as teacherService } from './teacherService';
+export { default as dashboardService } from './dashboardService';
+export { default as classService } from './classService';
+export { default as attendanceService } from './attendanceService';
+export { default as examService } from './examService';
+export { default as feeService } from './feeService';
+export { default as noticeService } from './noticeService';
+export { default as timetableService } from './timetableService';

@@ -1,0 +1,10 @@
+.container { display: flex; flex-direction: column; gap: 8px; }
+.dropzone { display: flex; flex-direction: column; align-items: center; padding: 32px; border: 2px dashed #cbd5e1; border-radius: 12px; cursor: pointer; transition: all 0.2s; background: #fafbfc; }
+.dropzone:hover { border-color: #4f46e5; background: #eef2ff; }
+.icon { font-size: 28px; color: #94a3b8; margin-bottom: 8px; }
+.text { font-size: 14px; font-weight: 600; color: #374151; margin: 0; }
+.hint { font-size: 12px; color: #94a3b8; margin: 4px 0 0; }
+.preview { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; background: #f1f5f9; border-radius: 10px; }
+.fileName { font-size: 13px; color: #334155; font-weight: 500; }
+.removeBtn { background: none; border: none; cursor: pointer; color: #ef4444; font-size: 18px; display: flex; }
+.error { font-size: 12px; color: #ef4444; }

@@ -1,0 +1,6 @@
+.badge { display: inline-flex; align-items: center; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; text-transform: capitalize; }
+.success { background: #ecfdf5; color: #059669; }
+.error { background: #fef2f2; color: #dc2626; }
+.warning { background: #fffbeb; color: #d97706; }
+.info { background: #eff6ff; color: #2563eb; }
+.default { background: #f1f5f9; color: #64748b; }
